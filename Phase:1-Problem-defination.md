@@ -17,8 +17,68 @@
 Will it have time limit?|
 For how long should it work in one go|
 will it wired or wireless?|
-What entertainment or learning expected?|Estalish the functions
+What entertainment or learning expected?|Establish the functions
 How should the machine interact with the machine?|
+
+# Data on Basic Survey And customer Interaction
+
+ Observation from the Lit.survey| Requirements
+ -------------------------------|-------------
+ Based on ease of handling Machine|The controlling of the system must be easily operable
+ Based on Nature of working of the Machine|The Machine should be automatic or remote control
+Based on the age group |The game Machine must be most suitable for age group of 10-15 years 
+Based on weight | The total weight should not exceed 4 kgs.
+Based on the attraction of the machine towards user| The Machine should be attractive with attracting elements and provide good entertainment
+
+Based on the cost of the material| the Machine should not exceed 4000 rs.
+
+### 1.1 List of design objectives
+1. The Machine must be easily operable and User friendly.
+2. The Machine must be made safe( no usage of toxic materials and sharp edges).
+3. The Machine must be affordable.
+4. The Machine should be user friendly, Rugged and safe to use.
+
+### 1.2 Priority among various objectives by Pair Wise Comparison Chart
+
+
+  objective|  safety|  user friendly|  Budget|   Rugged|  score
+------------|---------|----------------|---------|----------|--------
+  safety|****|1|1|1|3
+  user friendly|0|****|1|1|2
+  Budget|0|1|****|0|1
+  rugged|0|0|1|****|1
+
+## Rankings of the Objectives as follows:- 
+1. User-friendly
+2. Safety
+3. Budget
+4. Rugged
+
+## The Problem Definition…
+Version 1.1
+Design a gaming machine for   
+10 to 15 year old children which should be safe, affordable and user friendly.
+
+## Identifying Constraints.
+
+1. The Game Machine must be made safe without using toxic materials and sharp edges.
+2.The cost of the machine should not exceed 4000 rs.
+
+## The Problem Definition… 
+Version 1.2
+Design a gaming machine for   
+10 to 15 year old children which should be safe, affordable and user friendly and cost of machine should not exceed 4000/- and weight of the machine should be less than 1 kg.
+ 
+## Identifying Constraints
+
+
+
+
+
+
+
+
+ 
 
 
  
