@@ -1,7 +1,7 @@
 # Case study:
 
  ### Need statement: Game Machine.
-### Designers:Yamini, Vaishnavi, Sharath, Shridhar.
+### Designers: Yamini,Vaishnavi,Sharath,Shridhar.
 ### Clients:
 ### Users:
    Questions such as | This helps the designer to
