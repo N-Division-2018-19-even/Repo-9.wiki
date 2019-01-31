@@ -2,8 +2,8 @@
 
  ### Need statement: Game Machine.
 ### Designers: Yamini,Vaishnavi,Sharath,Shridhar.
-### Clients:
-### Users:
+### Clients: Sanjeev sir. 
+### Users: Childrens(10-15 years)
    Questions such as | This helps the designer to
   -------------------|---------------------------
  How will it be used?|
