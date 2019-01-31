@@ -55,21 +55,37 @@ Based on the cost of the material| the Machine should not exceed 4000 rs.
 4. Rugged
 
 ## The Problem Definition…
-Version 1.1
+## Version 1.1
 Design a gaming machine for   
 10 to 15 year old children which should be safe, affordable and user friendly.
 
 ## Identifying Constraints.
 
 1. The Game Machine must be made safe without using toxic materials and sharp edges.
-2.The cost of the machine should not exceed 4000 rs.
+2. The cost of the machine should not exceed 4000 rs.
 
 ## The Problem Definition… 
-Version 1.2
+## Version 1.2
 Design a gaming machine for   
-10 to 15 year old children which should be safe, affordable and user friendly and cost of machine should not exceed 4000/- and weight of the machine should be less than 1 kg.
+10 to 15 year old children which should be safe, affordable and user friendly and rugged surface cost of machine should not exceed 4000/- and weight of the machine should be less than 1 kg.
  
 ## Identifying Constraints
+1. The Machine should not exceed The cost of 4000.
+2. The weight of the Machine must be less Than 1 kg.
+3. The Machine must be rugged in nature
+
+## The Problem Definition…
+## Version 1.3 
+Design a stationary gaming machine for   
+10 to 15 year old children providing entertainment, also should be safe to use, affordable, rugged in nature and weight should not be more than 1 kg, cost of machine should not exceed  4000/-   and Machine should have atleast 1 hour of uninterruptible battery life.and the controlling radius of the machine must atleast 2 feets.and user friendly.
+
+
+## Identifying Constraints.
+1. The machine should have atleast 1 hour of battery life.
+2. The controlling radius of the machine must be atleast 2feets.
+
+
+
 
 
 
