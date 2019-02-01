@@ -3,22 +3,22 @@
  ### Need statement: Game Machine.
 ### Designers: Yamini,Vaishnavi,Sharath,Shridhar.
 ### Clients: Sanjeev sir. 
-### Users: Childrens(10-15 years)
-   Questions such as | This helps the designer to
-  -------------------|---------------------------
+### Users: Children
+   Questions such as | Answers |This helps the designer to
+  -------------------|---------|------------------
  How will it be used?|
-  will it be portable or stationary?|
-  who will be the user and what age group will it be used by?|Identify the clients Objective
-  will it be a group game or one on one game?|
+  will it be portable or stationary?|Portable|
+  what age group will it be used by?|Children of age group 10-15|Identify the clients Objective
+  will it be a group game or one on one game?|One on one game|
   what other features Expected?|
-  what will be the cost limit of the machine?|
-  what will be its dimensions?|
-  how much can it weigh?|Identify the constraints
-Will it have time limit?|
-For how long should it work in one go|
-will it wired or wireless?|
-What entertainment or learning expected?|Establish the functions
-How should the machine interact with the user?|
+  what will be the cost limit of the machine?|4000/-|
+  what will be its dimensions?|5feet*2.5feet|
+  how much can it weigh?|Maximum of 2kgs|Identify the constraints
+Will it have time limit?|Yes|
+For how long should it work in one go?|1 hour|
+will it wired or wireless?|Wireless|
+What entertainment or learning expected?|Entertainment|Establish the functions
+How should the machine interact with the user?|Remote control|
 
 # Data on Basic Survey And customer Interaction
 
