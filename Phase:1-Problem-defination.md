@@ -29,7 +29,6 @@ How should the machine interact with the machine?|
 Based on the age group |The game Machine must be most suitable for age group of 10-15 years 
 Based on weight | The total weight should not exceed 4 kgs.
 Based on the attraction of the machine towards user| The Machine should be attractive with attracting elements and provide good entertainment
-
 Based on the cost of the material| the Machine should not exceed 4000 rs.
 
 ### 1.1 List of design objectives
