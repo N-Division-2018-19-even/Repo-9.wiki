@@ -26,6 +26,11 @@ This machine uses digital servo motors, Arduino Due and five wire touchscreen. A
 ![](https://i.ytimg.com/vi/j4OmVLc_oDw/maxresdefault.jpg)
 https://youtu.be/K-F_T59ZDPw
 
+4.youtube - Arduino Target Game
+This target game uses arduino coontroller , photocells and servos. The code ensures that the target falls when it is hit by light.[5]
+https://youtu.be/AYLWPSkZQog
+ 
+
 ## Table 1 Information Collected by various sources
 SL.NO. | COMPONENTS/PARTS USED | MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS
 ----- | ----- | ----- |-----
@@ -64,6 +69,7 @@ SL.NO. | COMPONENTS | RETAIL PRICE | ONLINE PRICE
  * [2]  Arduino Pinball retrived from :  https://youtu.be/5JXA0vw211o
  * [3]  Ball On Plate PID Controller retrived from : https://youtu.be/K-F_T59ZDPw
  * [4]  Cost information collected from : https://www.amazon.in/?ie=UTF8&tag=googinabkkenshoo-21&ascsubtag=_k_Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB_k_&gclid=Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB
+* [5] Arduino Target Game is retrieved from - https://youtu.be/AYLWPSkZQog
  
 
 
