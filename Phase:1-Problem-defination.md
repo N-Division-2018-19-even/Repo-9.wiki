@@ -18,7 +18,7 @@ Will it have time limit?|
 For how long should it work in one go|
 will it wired or wireless?|
 What entertainment or learning expected?|Establish the functions
-How should the machine interact with the machine?|
+How should the machine interact with the user?|
 
 # Data on Basic Survey And customer Interaction
 
