@@ -12,7 +12,7 @@
   will it be a group game or one on one game?|
   what other features Expected?|
   what will be the cost limit of the machine?|
-  what will be its dimen0sions?|
+  what will be its dimensions?|
   how much can it weigh?|Identify the constraints
 Will it have time limit?|
 For how long should it work in one go|
