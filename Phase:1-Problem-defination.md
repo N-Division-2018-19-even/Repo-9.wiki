@@ -12,7 +12,7 @@
   will it be a group game or one on one game?|One on one game|
   what other features Expected?|
   what will be the cost limit of the machine?|4000/-|
-  what will be its dimensions?|5feet*2.5feet|
+  what will be its dimensions?|3feet*1.5feet|
   how much can it weigh?|Maximum of 2kgs|Identify the constraints
 Will it have time limit?|Yes|
 For how long should it work in one go?|1 hour|
@@ -57,39 +57,30 @@ Based on the cost of the material| the Machine should not exceed 4000 rs.
 ## Version 1.1
 Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable.
 
-## The Problem Definition…
-## Version 1.1
-Design a gaming machine for   
-10 to 15 year old children which should be safe, affordable and user friendly.
+ 
+ ## Identifying Constraints.
 
-## Identifying Constraints.
-
-1. The Game Machine must be made safe without using toxic materials and sharp edges.
+1.It should weigh around 2kgs. 
 2. The cost of the machine should not exceed 4000 rs.
+3.Dimensioiins should be around 3 feet of length and 1.5 feet of width.
+4.The controlling radius of the Machine should be atmost 3 feet.
+
 
 ## The Problem Definition… 
 ## Version 1.2
-Design a gaming machine for   
-10 to 15 year old children which should be safe, affordable and user friendly and rugged surface cost of machine should not exceed 4000/- and weight of the machine should be less than 1 kg.
+Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable. cost of the Machine should not exceed 4000rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3feet length and 1.5 width. Controlling radius of the machine must be atmost 3 feet.   
  
-## Identifying Constraints
-1. The Machine should not exceed The cost of 4000.
-2. The weight of the Machine must be less Than 1 kg.
-3. The Machine must be rugged in nature
+## Establishing the Functions.
+1. It should launch pin ball when the game begins.
+2.It should accept commands from the user and move the flippers accordingly.
+3.When the pin ball touches the bottom of the game board it should indicate end of the Game.
 
+ 
+
+ 
 ## The Problem Definition…
 ## Version 1.3 
-Design a stationary gaming machine for   
-10 to 15 year old children providing entertainment, also should be safe to use, affordable, rugged in nature and weight should not be more than 1 kg, cost of machine should not exceed  4000/-   and Machine should have atleast 1 hour of uninterruptible battery life.and the controlling radius of the machine must atleast 2 feets.and user friendly.
-
-
-## Identifying Constraints.
-1. The machine should have atleast 1 hour of battery life.
-2. The controlling radius of the machine must be atleast 2feets.
-
-
-
-
+ Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable. cost of the Machine should not exceed 4000rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3feet length and 1.5 width. Controlling radius of the machine must be atmost 3 feet. Machine should launch the pin ball  when the GAme begins.it should accept the commands from the user and move the flippers accordingly.it should be able to indicate  the end of the game when the ball hits the bottom of the game board. 
 
 
 
