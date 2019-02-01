@@ -59,10 +59,10 @@ SL.NO. | COMPONENTS | RETAIL PRICE | ONLINE PRICE
 
 
 ## REFERENCES 
-[1] Simon Says Arduino Game 4.0 retrived from :  https://youtu.be/i2S2wDTOYU8 
-[2] Arduino Pinball retrived from :  https://youtu.be/5JXA0vw211o
-[3] Ball On Plate PID Controller retrived from : https://youtu.be/K-F_T59ZDPw
-[4]Cost information collected from : https://www.amazon.in/?ie=UTF8&tag=googinabkkenshoo-21&ascsubtag=_k_Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB_k_&gclid=Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB
+ * [1]  Simon Says Arduino Game 4.0 retrived from :  https://youtu.be/i2S2wDTOYU8 
+ * [2]  Arduino Pinball retrived from :  https://youtu.be/5JXA0vw211o
+ * [3]  Ball On Plate PID Controller retrived from : https://youtu.be/K-F_T59ZDPw
+ * [4]  Cost information collected from : https://www.amazon.in/?ie=UTF8&tag=googinabkkenshoo-21&ascsubtag=_k_Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB_k_&gclid=Cj0KCQiA1sriBRD-ARIsABYdwwF4EhB1ryeFrdQFpGrGeWAL6dfFDb-cZBYkASRgqFXGfgPn3aVnISwaApPZEALw_wcB
  
 
 
