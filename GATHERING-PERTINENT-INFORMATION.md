@@ -23,6 +23,7 @@ https://youtu.be/5JXA0vw211o
 
 3.youtube - Ball On Plate PID Controller 
 This machine uses digital servo motors, Arduino Due and five wire touchscreen. A PID controller is used to control the ball and a tv remote control is used to give commands (for example circles and squares).[3]
+![](https://i.ytimg.com/vi/j4OmVLc_oDw/maxresdefault.jpg)
 https://youtu.be/K-F_T59ZDPw
 
 ## Table 1 Information Collected by various sources
