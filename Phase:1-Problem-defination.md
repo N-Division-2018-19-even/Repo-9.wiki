@@ -7,16 +7,16 @@
    Questions such as | Answers |This helps the designer to
   -------------------|---------|------------------
  How will it be used?|
-  will it be portable or stationary?|Portable|
+  will it be portable or stationary?|stationary|
   what age group will it be used by?|Children of age group 10-15|Identify the clients Objective
   will it be a group game or one on one game?|One on one game|
   what other features Expected?|
   what will be the cost limit of the machine?|4000/-|
-  what will be its dimensions?|3feet*1.5feet|
+  what will be its dimensions?|2feet*3feet*3feet|
   how much can it weigh?|Maximum of 2kgs|Identify the constraints
 Will it have time limit?|Yes|
-For how long should it work in one go?|1 hour|
-will it wired or wireless?|Wireless|
+For how long should it work in one go?|3 hour|
+will it wired or wireless?|Wired|
 What entertainment or learning expected?|Entertainment|Establish the functions
 How should the machine interact with the user?|Remote control|
 
@@ -33,29 +33,29 @@ Based on the cost of the material| the Machine should not exceed 4000 rs.
 
 ### 1.1 List of design objectives
 1. It should be entertaining.
-2. The Machine must be User friendly.
+2. The Machine must be exciting.
 3. The Machine must be made safe to use.
 4. The Machine must be cost effective.
 
 ### 1.2 Priority among various objectives by Pair Wise Comparison Chart
 
 
-  objective|  safety|  user friendly|  Budget | Entertainment | score
+  objective|  safety|  exciting |  Budget | Entertainment | score
 -----------|--------|---------------|---------|---------------|--------
   safety|****|1|1|1|3
-  user friendly|0|****|1|1|2
+  exciting|0|****|1|1|2
   Budget|0|0|****|0|0
   entertainment|0|0|1|****|1
 
 ## Rankings of the Objectives as follows:- 
 1. Safety
-2. user friendly
+2. exciting
 3. entertainment
 4. cost effective
 
 ## The Problem Definition
 ## Version 1.1
-Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable.
+Design a gaming machine for entertainment of the children which should be safe, exciting and affordable.
 
  
  ## Identifying Constraints.
