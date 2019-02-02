@@ -24,12 +24,11 @@ How should the machine interact with the user?|Remote control|
 
  Observation from the Lit.survey| Requirements
  -------------------------------|-------------
- Based on ease of handling Machine|The controlling of the system must be easily operable
- Based on Nature of working of the Machine|The Machine should be automatic or remote control
-Based on the age group |The game Machine must be most suitable for age group of 10-15 years 
-Based on weight | The total weight should not exceed 4 kgs.
-Based on the attraction of the machine towards user| The Machine should be attractive with attracting elements and provide good entertainment
-Based on the cost of the material| the Machine should not exceed 4000 rs.
+Based on the requirements of the clients | the game should be exciting and enticing
+People have tendency to buy affordable and attractive goods | The gaming machine should be good looking
+Based on the indications given by the gaming machine to the client | The gaming machine should notify the beginning and completion of the game 
+Based on the cost of competing gaming machines in the market | The gaming machine should not exceed 4000 rs.
+Based on the dimensions of the machine | The dimensions of the machine must be 3*2*1(feet)
 
 ### 1.1 List of design objectives
 1. It should be entertaining.
