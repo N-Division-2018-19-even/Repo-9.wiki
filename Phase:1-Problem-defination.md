@@ -32,10 +32,10 @@ Based on the attraction of the machine towards user| The Machine should be attra
 Based on the cost of the material| the Machine should not exceed 4000 rs.
 
 ### 1.1 List of design objectives
-1. It should be entertaining.
-2. The Machine must be User friendly.
-3. The Machine must be made safe to use.
-4. The Machine must be cost effective.
+* 1. It should be entertaining.
+* 2. The Machine must be User friendly.
+* 3. The Machine must be made safe to use.
+* 4. The Machine must be cost effective.
 
 ### 1.2 Priority among various objectives by Pair Wise Comparison Chart
 
@@ -48,10 +48,10 @@ Based on the cost of the material| the Machine should not exceed 4000 rs.
   entertainment|0|0|1|****|1
 
 ## Rankings of the Objectives as follows:- 
-1. Safety
-2. user friendly
-3. entertainment
-4. cost effective
+* 1. Safety
+* 2. user friendly
+* 3. entertainment
+* 4. cost effective
 
 ## The Problem Definition…
 ## Version 1.1
@@ -60,20 +60,20 @@ Design a gaming machine for entertainment of the children which should be safe, 
  
  ## Identifying Constraints.
 
-1.It should weigh around 2kgs. 
-2. The cost of the machine should not exceed 4000 rs.
-3.Dimensions should be around 3 feet of length and 1.5 feet of width.
-4.The controlling radius of the Machine should be atmost 3 feet.
+* 1.It should weigh around 2kgs. 
+* 2. The cost of the machine should not exceed 4000 rs.
+* 3.Dimensions should be around 3 feet of length and 1.5 feet of width.
+* 4.The controlling radius of the Machine should be atmost 3 feet.
 
 
 ## The Problem Definition… 
 ## Version 1.2
-Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable ,cost of the Machine should not exceed 4000rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3feet length and 1.5 width. Controlling radius of the machine must be atmost 3 feet.   
+Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable ,cost of the Machine should not exceed 4000 rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3feet length and 1.5 width. Controlling radius of the machine must be at most 3 feet.   
  
 ## Establishing the Functions.
-1. It should launch pin ball when the game begins.
-2.It should accept commands from the user and move the flippers accordingly.
-3.When the pin ball touches the bottom of the game board it should indicate end of the Game.
+* 1. It should launch pin ball when the game begins.
+* 2.It should accept commands from the user and move the flippers accordingly.
+* 3.When the pin ball touches the bottom of the game board it should indicate end of the Game.
 
  
 
