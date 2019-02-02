@@ -32,10 +32,10 @@ Based on the attraction of the machine towards user| The Machine should be attra
 Based on the cost of the material| the Machine should not exceed 4000 rs.
 
 ### 1.1 List of design objectives
-* 1. It should be entertaining.
-* 2. The Machine must be User friendly.
-* 3. The Machine must be made safe to use.
-* 4. The Machine must be cost effective.
+1. It should be entertaining.
+2. The Machine must be User friendly.
+3. The Machine must be made safe to use.
+4. The Machine must be cost effective.
 
 ### 1.2 Priority among various objectives by Pair Wise Comparison Chart
 
