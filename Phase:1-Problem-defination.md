@@ -1,4 +1,4 @@
-# Case study:
+
 
  ### Need statement: Game Machine.
 ### Designers: Yamini,Vaishnavi,Sharath,Shridhar.
