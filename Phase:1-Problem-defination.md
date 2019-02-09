@@ -6,29 +6,26 @@
 ### Users: Children.
    Questions such as | Answers |This helps the designer to
   -------------------|---------|------------------
- How will it be used?|
+  How will it be used?| Entertainment | Identify the clients Objective
   will it be portable or stationary?|stationary|
-  what age group will it be used by?|Children of age group 10-15|Identify the clients Objective
-  will it be a group game or one on one game?|One on one game|
+  what age group will it be used by?|Children of age group 10-15|
   what other features Expected?|
-  what will be the cost limit of the machine?|4000/-|
-  what will be its dimensions?|2feet*3feet*3feet|
-  how much can it weigh?|Maximum of 2kgs|Identify the constraints
-Will it have time limit?|Yes|
-For how long should it work in one go?|3 hour|
-will it wired or wireless?|Wired|
-What entertainment or learning expected?|Entertainment|Establish the functions
-How should the machine interact with the user?|Remote control|
+  what will be the cost limit of the machine?|4000/-| Identify the constraints
+  what will be its dimensions?|3feet * 2feet * 1feet|
+  For how long should it work in one go?|3 hours|
+  What will be the weight of the machine? | atmost 2kg |
+  will it wired or wireless?|Wired
+  How should the machine interact with the user?|Remote control|Establish the functions
 
 # Data on Basic Survey And customer Interaction
 
  Observation from the Lit.survey| Requirements
  -------------------------------|-------------
-Based on the requirements of the clients | the game should be exciting and enticing
+Based on the requirements of the clients | the game should be exciting and enticing and challenging
 People have tendency to buy affordable and attractive goods | The gaming machine should be good looking
 Based on the indications given by the gaming machine to the client | The gaming machine should notify the beginning and completion of the game 
 Based on the cost of competing gaming machines in the market | The gaming machine should not exceed 4000 rs.
-Based on the dimensions of the machine | The dimensions of the machine must be 3*2*1(feet)
+Based on the dimensions of the machine | The dimensions of the machine must be 3 * 2 * 1(feet)
 
 ### 1.1 List of design objectives
 1. It should be entertaining.
@@ -58,28 +55,30 @@ Design a gaming machine for entertainment of the children which should be safe, 
 
  
  ## Identifying Constraints.
+ 
+* 1.The cost of the machine should not exceed 4000 rs.
+* 2.Dimensions should not be more than 3 feet of length and 2 feet of width 1 feet of height.
+* 3.The machine should not weigh ore than 2kgs.
 
-1. It should weigh around 2kgs. 
-2. The cost of the machine should not exceed 4000 rs.
-3. Dimensions should be around 3 feet of length and 1.5 feet of width.
-4. The controlling radius of the Machine should be atmost 3 feet.
 
 
 ## The Problem Definition 
 ## Version 1.2
-Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable ,cost of the Machine should not exceed 4000 rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3feet length and 1.5 width. Controlling radius of the machine must be at most 3 feet.   
+Design a gaming machine for entertainment of the children which should be safe, exciting and affordable.It should not exceed 4000 rs. The machine should not be more than 3 feet of length and 2 feet of width 1 feet of height. The machine can weigh upto 2 kgs.
+   
  
 ## Establishing the Functions.
-1.  It should launch pin ball when the game begins.
-2.  It should accept commands from the user and move the flippers accordingly.
-3.  When the pin ball touches the bottom of the game board it should indicate end of the Game.
+1. It should indicate the beginning and the end of the Game.
+2. It should display the score as zero at the beginning of the game.
+3. It should keep a track of player's score and display the changes in score as the game continues.    
 
  
 
  
 ## The Problem Definition
 ## Version 1.3 
- Design a gaming machine for entertainment of the children which should be safe, user friendly and affordable. cost of the Machine should not exceed 4000 rs.And weight of the machine should not exceed 2 kg. The dimensions should be around 3 feet of length and 1.5 feet of width. Controlling radius of the machine must be at most 3 feet. Machine should launch the pin ball  when the Game begins.It should accept the commands from the user and move the flippers accordingly.It should be able to indicate  the end of the game when the ball hits the bottom of the game board. 
+Design a gaming machine for entertainment of the children which should be safe, exciting and affordable.It should not exceed 4000 rs. The machine should not be more than 3 feet of length and 2 feet of width 1 feet of height. The machine can weigh upto 2 kgs. The gaming machine should indicate the beginning and the end of the Game. It should display the score as zero at the beginning of the game. It should keep a track of player's score and display the changes in score as the game continues. 
+ 
 
 
 
