@@ -22,7 +22,7 @@
  Observation from the Lit.survey| Requirements
  -------------------------------|-------------
 Based on the requirements of the clients | the game should be exciting and enticing and challenging
-People have tendency to buy affordable and attractive goods | The gaming machine should be good looking
+People have tendency to buy affordable and attractive goods | The gaming machine should be pleasing to the customer's eyes.
 Based on the indications given by the gaming machine to the client | The gaming machine should notify the beginning and completion of the game 
 Based on the cost of competing gaming machines in the market | The gaming machine should not exceed 4000 rs.
 Based on the dimensions of the machine | The dimensions of the machine must be 3 * 2 * 1(feet)
