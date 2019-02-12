@@ -16,7 +16,7 @@
  what will be the cost of the machine ? | atmost 4000rs | constraints
  will it be portable or stationary ? | stationary | constraints
  How much can it weigh ? | weight should be comparatively less, so that the handling of the machine becomes easy | constraint
- how many times will the player be able to play the game ? | n number of times ,till the player misses the target | function
+ how many times will the player be able to play the game ? | as many number of times till the player misses the target | function
  
  
  # Data on Basic Survey And customer Interaction
