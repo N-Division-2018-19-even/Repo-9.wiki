@@ -4,6 +4,12 @@ Design a gaming machine to be used in shopping malls for entertainment of the ch
 ### BLACK BOX REPRESENTATION : 
 ![](https://user-images.githubusercontent.com/41021155/52688514-d22b1600-2f7c-11e9-8b90-e89bfc6ebe4f.jpg)
 
+### MAIN FUNCTIONS : 
+* Accepting the tokens.
+* Background music and glowing of LED lights. 
+* Following the instructions given using joystick.
+* Display of score board.
+
 
 
 
