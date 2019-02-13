@@ -34,27 +34,27 @@ Based on the dimensions of the machine | The dimensions of the machine must be 2
 1. It should be entertaining.
 2. The Machine must be interactive.
 3. The Machine must be made aesthetically pleasing.
-4. The Machine must be cost effective.
+4. The Machine must be user friendly.
 
 ### 1.2 Priority among various objectives by Pair Wise Comparison Chart
 
 
-  objective|  entertaining |  interactive  |  aesthetically pleasing  | cost effective | score
+  objective|  entertaining |  interactive  |  aesthetically pleasing  | user friendly | score
 -----------|--------|---------------|---------|---------------|--------
   entertaining|****|1|1|1|3
   interactive|0|****|1|1|2
   aesthetically pleasing|0|0|****|1|1
-  cost effective|0|0|0|****|0
+  user friendly|0|0|0|****|0
 
 ## Rankings of the Objectives as follows:- 
 1.entertaining
 2.interactive
 3. aesthetically pleasing
-4. cost effective
+4. user friendly
 
 ## The Problem Definition
 ## Version 1.1
-Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and cost effective. 
+Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly. 
 
  ## Identifying Constraints.
  
@@ -67,7 +67,7 @@ Design a gaming machine to be used in shopping malls for entertainment of the ch
 
 ## The Problem Definition 
 ## Version 1.2
-The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.
+Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.
    
  
 ## Establishing the Functions.
@@ -80,7 +80,7 @@ The machine should not cost more than 4000rs. It's dimensions should be within 2
 
 ## The Problem Definition
 ## Version 1.3 
-The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.The machine should start the game when the tokens are inserted.It should indicate the beginning and the end of the Game.It should take instructions from the player through joystick and do as instructed.It should keep a track of the player's score and display the same.It should be able to upgrade to the next level of game if the player plays well. 
+Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.It should start the game when the tokens are inserted.It should indicate the beginning and the end of the Game.It should take instructions from the player through joystick and do as instructed.It should keep a track of the player's score and display the same.It should be able to upgrade to the next level of game if the player plays well. 
  
  
 
