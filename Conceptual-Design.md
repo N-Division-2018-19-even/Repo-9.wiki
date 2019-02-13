@@ -22,6 +22,9 @@ Input the token | Accepts the valid token and stores.
 ||drops the sack
 ||If the sack hits the target,it should sense and score gets increased by one.else displays the end of the game 
 
+### FUNCTIONAL TREE
+![](![tree f1](https://user-images.githubusercontent.com/41021155/52694390-92b9f500-2f8f-11e9-8bcc-99fcc6e1f5d0.jpg))
+
 
 
 
