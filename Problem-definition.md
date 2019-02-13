@@ -11,7 +11,7 @@
  how will it be operated ? | using joystick | functions
  how will the machine start the game ? | tokens | functions
  what other features are required ? | it should be aesthetically pleasing and should have background music and big enough to draw the attention of people. | objective
- what can be the maximum duration of each game ? | 10 seconds | constraints
+ what can be the maximum duration to drop the object game ? | 10 seconds | constraints
  what will be the size of the machine ? | atmost 2 * 2 * 3 | constraint 
  what will be the cost of the machine ? | atmost 4000rs | constraints
  will it be portable or stationary ? | stationary | constraints
@@ -60,14 +60,14 @@ Design a gaming machine to be used in shopping malls for entertainment of the ch
  
 * 1.The cost of the machine should not exceed 4000 rs.
 * 2.Dimensions should not be more than 2 * 2 * 3 feet.
-* 3.The maximum duration of each game should be 10 seconds.
+* 3.The maximum duration to drop each object should be 10 seconds.
 * 4.The machine should be easy to handle.
 
 
 
 ## The Problem Definition 
 ## Version 1.2
-Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.
+Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration to drop each object should be 10 seconds.The machine should be easy to handle.
    
  
 ## Establishing the Functions.
@@ -80,7 +80,7 @@ Design a gaming machine to be used in shopping malls for entertainment of the ch
 
 ## The Problem Definition
 ## Version 1.3 
-Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration of each game should be 10 seconds.The machine should be easy to handle.It should start the game when the tokens are inserted.It should indicate the beginning and the end of the Game.It should take instructions from the player through joystick and do as instructed.It should keep a track of the player's score and display the same.It should be able to upgrade to the next level of game if the player plays well. 
+Design a gaming machine to be used in shopping malls for entertainment of the children which should be entertaining , interactive , aesthetically pleasing and user friendly.The machine should not cost more than 4000rs. It's dimensions should be within 2 * 2 * 3 feet.The maximum duration to drop each object should be 10 seconds.The machine should be easy to handle.It should start the game when the tokens are inserted.It should indicate the beginning and the end of the Game.It should take instructions from the player through joystick and do as instructed.It should keep a track of the player's score and display the same.It should be able to upgrade to the next level of game if the player plays well. 
  
  
 
