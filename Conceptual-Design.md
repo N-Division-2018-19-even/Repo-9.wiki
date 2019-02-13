@@ -11,17 +11,18 @@ Design a gaming machine to be used in shopping malls for entertainment of the ch
 * Display of score board.
 
 ### USER INTERACTION AND SYSTEM BEHAVIOR
-USER INTERACTION | SYSTEM BEHAVIOUR
+USER INTERACTION|SYSTEM BEHAVIOR
 ---------------- | ----------------
 Input the token | Accepts the valid token and stores.
-                | Timer starts 
-                | Indicates the beginning of the Game.|
-                | Displays Zero on the score board as initial score.|
-                | Board starts rotating |
-Movement Of the board|Collects the sack|
-                     |drops the sack|
-                     |If the sack hits the target,it should sense and score gets increased by one.else displays the end of 
-                        the game |
+||Timer starts 
+||Indicates the beginning of the Game.
+||Displays Zero on the score board as initial score.
+||Board starts rotating 
+|Movement Of the board|Collects the sack
+||drops the sack
+||If the sack hits the target,it should sense and score gets increased by one.else displays the end of the game 
+
+
 
 
 
