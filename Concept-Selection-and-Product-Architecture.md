@@ -2,18 +2,33 @@
 ##  OBJECTIVES 
 
 1) Entertainment 
-2) Interactive   
+2) Interaction   
 3) Aesthetics    
 4) User friendly
+5) Use of standard parts
+6) cost 
 
 ### WEIGHTAGE
 
 Objectives|Weightage
 ----------|---------
 Entertainment|8
-Interactive|7
 Aesthetics|4
 User friendly|6
+Use of standard parts|5
+cost|4
+
+
+### PUGH Chart
+
+Objectives|Weightage|Design-1|Design-2|Design-3|Design-4 
+----------|---------|--------|--------|--------|--------
+Entertainment| | | | | |
+Aesthetics| | | | | |
+Userfriendly| | | | | |
+Use of standard parts| | | | | |
+cost| | | | |
+Total score| | | | | |
 
 
 
