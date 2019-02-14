@@ -45,7 +45,7 @@ Input the token | Accepts the token.
 ![desing 3](https://user-images.githubusercontent.com/41021155/52801387-be2e0400-30a3-11e9-9c38-3b8fbddae531.jpg)
 
 * Design 4 : 
-![desingn 4](https://user-images.githubusercontent.com/41021155/52801456-e158b380-30a3-11e9-821f-14e87875bcf6.jpg)
+
 
 
 
