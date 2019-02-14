@@ -30,6 +30,9 @@ Input the token | Accepts the token.
 ### FUNCTIONAL TREE
 ![tree final](https://user-images.githubusercontent.com/41021155/52793250-51127280-3093-11e9-8e67-7bce366e6838.jpg)
 
+### GLASS BOX
+![g box f 0](https://user-images.githubusercontent.com/41021155/52800802-82466f00-30a2-11e9-8fb2-73f3b7e5bc9f.jpg)
+
 
 
 
