@@ -28,6 +28,8 @@ Input the token | Accepts the token.
 ||if the player goes further with successful hits then the game will be upgraded to the next level by increasing the speed of the board.
 ||if the object does not hit the target , it will display end of game.   
 ### FUNCTIONAL TREE
+![tree final](https://user-images.githubusercontent.com/41021155/52793250-51127280-3093-11e9-8e67-7bce366e6838.jpg)
+
 
 
 
