@@ -36,15 +36,36 @@ Input the token | Accepts the token.
 ### DESIGNS
 
 * Design 1 : 
+
+
+
+
+
+
 ![design 1](https://user-images.githubusercontent.com/41021155/52801371-b53d3280-30a3-11e9-92d7-6ec955de264b.jpg) 
 
 * Design 2 : 
+
+
+
+
+
 ![design 2](https://user-images.githubusercontent.com/41021155/52801422-d00fa700-30a3-11e9-8e72-49fe1d788e6e.jpg)
 
 * Design 3 : 
+
+
+
+
+
 ![desing 3](https://user-images.githubusercontent.com/41021155/52801387-be2e0400-30a3-11e9-9c38-3b8fbddae531.jpg)
 
 * Design 4 : 
+
+
+
+
+
 ![desingn 4](https://user-images.githubusercontent.com/41021155/52801920-e5390580-30a4-11e9-9cf7-049639b3e9bf.jpg)
 
 
