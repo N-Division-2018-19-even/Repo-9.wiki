@@ -36,6 +36,8 @@ Input the token | Accepts the token.
 ### MORPHOLOGICAL CHART
 Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 
 ---- | ---- | ---- | ---- | ----
+Storage | Tokens | objects | |
+Controlling and processing unit |  
 
 ### DESIGNS
 
