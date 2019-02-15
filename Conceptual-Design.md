@@ -33,6 +33,10 @@ Input the token | Accepts the token.
 ### GLASS BOX
 ![g box f 0](https://user-images.githubusercontent.com/41021155/52800802-82466f00-30a2-11e9-8fb2-73f3b7e5bc9f.jpg)
 
+### MORPHOLOGICAL CHART
+Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 
+---- | ---- | ---- | ---- | ----
+
 ### DESIGNS
 
 * Design 1 : 
