@@ -28,7 +28,7 @@ Aesthetics| 4 | | Datum | | |
 User-friendly| 6 | | Datum | | |
 Use of standard parts| 5 | | Datum | | |
 cost| 4 | | Datum | |
-Total score| | | Datum | | |
+Total score| | | 0 | | |
 
 
 
