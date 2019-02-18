@@ -14,7 +14,7 @@ Objectives|Weightage
 ----------|---------
 Entertainment|8
 Aesthetics|4
-User friendly|6
+User-friendly|6
 Use of standard parts|5
 cost|4
 
@@ -23,12 +23,12 @@ cost|4
 
 Objectives|Weightage|Design-1|Design-2|Design-3|Design-4 
 ----------|---------|--------|--------|--------|--------
-Entertainment| | | | | |
-Aesthetics| | | | | |
-Userfriendly| | | | | |
-Use of standard parts| | | | | |
-cost| | | | |
-Total score| | | | | |
+Entertainment| 8 | | Datum | | |
+Aesthetics| 4 | | Datum | | |
+User-friendly| 6 | | Datum | | |
+Use of standard parts| 5 | | Datum | | |
+cost| 4 | | Datum | |
+Total score| | | Datum | | |
 
 
 
