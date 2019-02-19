@@ -23,13 +23,11 @@ cost|4
 
 Objectives|Weightage|Design-1|Design-2|Design-3|Design-4 
 ----------|---------|--------|--------|--------|--------
-Entertainment| 8 | | Datum | | |
-Aesthetics| 4 | | Datum | | |
-User-friendly| 6 | | Datum | | |
-Use of standard parts| 5 | | Datum | | |
-cost| 4 | | Datum | |
-Total score| | | 0 | | |
-
-
-
+Entertainment| 8 | +| Datum |- | ++|
+Aesthetics| 4 | +| Datum | -| --|
+User-friendly| 6 |-- | Datum |0 |- |
+Use of standard parts| 5 |-- | Datum |0 |- |
+cost| 4 | 0| Datum | -| +|
++score| | 12|0|0|20|
+-score| |-22|0|-16|19|
 
