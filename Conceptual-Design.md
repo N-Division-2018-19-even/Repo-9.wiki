@@ -38,7 +38,8 @@ Input the token | Accepts the token.
 ### MORPHOLOGICAL CHART
 Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 
 ---- | ---- | ---- | ---- | ----
-Storing of tokens |  |   | |
+Storing of tokens |  ![image](https://user-images.githubusercontent.com/46929592/53021366-12a7f980-347f-11e9-8f4a-937413d19401.png)
+|   | |
 Movement of Dropper 
  storing of objects |   | |   |   
  controller used for dropping
