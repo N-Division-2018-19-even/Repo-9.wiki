@@ -32,3 +32,5 @@ cost| 4 | 0| Datum | -| +|
 -score| |-22|0|-16|-19|
 Total score| |-12|0|-16|1|
 
+Hence the best concept selected is: Design-4
+
