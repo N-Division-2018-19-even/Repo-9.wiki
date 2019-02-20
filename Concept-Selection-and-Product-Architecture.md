@@ -23,14 +23,14 @@ cost|4
 
 Objectives|Weightage|Design-1|Design-2|Design-3|Design-4 
 ----------|---------|--------|--------|--------|--------
-Entertainment| 8 | 0| Datum |0 | 0|
-Aesthetics| 4 | +| Datum | -| --|
-User-friendly| 6 |-- | Datum |0 |- |
-Use of standard parts| 5 |-- | Datum |0 |- |
-cost| 4 | 0| Datum | -| +|
-+score| |  4|0|0| 4|
--score| |-22|0|-16|-19|
-Total score| |-18|0|-16|-15|
+Entertainment| 8 | 0| 0 |0 | datum|
+Aesthetics| 4 | +| -- | -|datum|
+User-friendly| 6 |-- | -|0 |datum|
+Use of standard parts| 5 |-- |- |0 |datum|
+cost| 4 | 0| + | -| datum|
++score| |  4|4|0| 0|
+-score| |-22|-19|-16|0|
+Total score| |-18|-15|-16|0|
 
 Hence the best concept selected is: Design-4
 
@@ -38,14 +38,38 @@ Hence the best concept selected is: Design-4
 Design no.|objective |score given | justification
 -----|-----|-----|-----
 1|entertainment|0|Entertainment is same in all designs
-||Aesthetics|+|It is not as coulourful and pleasing to the eyes
+||Aesthetics|+|it looks complicated.
 ||user-friendly|--|It might cause discomfort to the player when moving the joystick
 ||use of standard parts|--|It requires a storage outside the game to store the objects
-3|entertainment|
 
 Design no.|objective|score given|justification
 ----------|---------|-----------|-------------
-|3|Entertainment|0|Entertainment is same in all designs 
+|2|Entertainment|0|Entertainment is same in all designs 
+||aesthetics|--|It is not as coulourful and pleasing to the eyes
+||user-friendly|-|quick actions between user and machine cannot be guaranteed
+||use of standard parts|-|It requires a storage outside the game to store the objects
+
+Design no.|objective|score given|justification
+----------|---------|-----------|-------------
+|3|entertainment|0|Entertainment is same in all designs
+||aesthetics|-|It is not as attractive.
+||user-friendly|0|There is no much difference.
+||use of standard parts|0|There isn't much difference.
+
+
+Hence the best concept selected is: Design-4
+
+
+### IDENTIFIED LIST OF SUB-SYSTEMS
+*Dropper((controlling unit)
+*Processing unit (score calculation)
+
+
+
+
+
+
+
 
 
 
