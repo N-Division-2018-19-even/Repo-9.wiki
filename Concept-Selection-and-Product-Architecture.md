@@ -69,14 +69,9 @@ Hence the best concept selected is: Design-4
 ### Interaction Details
  
 ![sub 1 new](https://user-images.githubusercontent.com/46955169/53084666-53f3e400-3527-11e9-9132-d72695722735.jpg)
-The Frame covers the game and acts like the skeleton .it is responsible for the aesthetics(i.e blinking of LED lights) of the game.And it is also responsible for the background music.  
+The Frame covers the game and acts like the skeleton .it is responsible for the aesthetics(i.e blinking of LED lights) of the game.And it is also responsible for the background music.No data interaction is required.   
 
-
-
-
-
-
-
-
-
-
+ 
+ 
+![sub 2 new](https://user-images.githubusercontent.com/46955169/53085290-8ce08880-3528-11e9-9594-98cdbcf59834.jpg)
+ The object is collected from the storage into the dropper.Object is dropped onto the rotating unit.The calculation of score takes place after the object hits the target.The dropper is controlled using Joystick.
