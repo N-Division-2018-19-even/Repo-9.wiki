@@ -61,8 +61,10 @@ Hence the best concept selected is: Design-4
 
 
 ### IDENTIFIED LIST OF SUB-SYSTEMS
+*Storage unit
 *Dropper((controlling unit)
 *Processing unit (score calculation)
+
 
 
 
