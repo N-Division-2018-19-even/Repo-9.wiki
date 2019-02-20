@@ -28,9 +28,9 @@ Aesthetics| 4 | +| Datum | -| --|
 User-friendly| 6 |-- | Datum |0 |- |
 Use of standard parts| 5 |-- | Datum |0 |- |
 cost| 4 | 0| Datum | -| +|
-+score| | 12|0|0|20|
++score| |  4|0|0| 4|
 -score| |-22|0|-16|-19|
-Total score| |-12|0|-16|1|
+Total score| |-18|0|-16|-15|
 
 Hence the best concept selected is: Design-4
 
