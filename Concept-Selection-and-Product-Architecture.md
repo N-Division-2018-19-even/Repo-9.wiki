@@ -67,7 +67,8 @@ Hence the best concept selected is: Design-4
 4. Control unit
 
 ### Interaction Details
-
+ 
+![sub 1 new](https://user-images.githubusercontent.com/46955169/53084666-53f3e400-3527-11e9-9132-d72695722735.jpg)
 The Frame covers the game and acts like the skeleton .it is responsible for the aesthetics(i.e blinking of LED lights) of the game.And it is also responsible for the background music.  
 
 
