@@ -39,10 +39,11 @@ Input the token | Accepts the token.
 Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 
 ---- | ---- | ---- | ---- | ----
 Storing of tokens |![untitled](https://user-images.githubusercontent.com/46929592/53071528-85a98280-3508-11e9-9d71-5dcaeb24dc83.png)  |![thv7539sda](https://user-images.githubusercontent.com/46929592/53071578-a07bf700-3508-11e9-8b8a-37748c3f2024.jpg)  |![thq04638zt](https://user-images.githubusercontent.com/46929592/53071587-a7a30500-3508-11e9-8e39-b7245b7132cc.jpg) |![th91nl6ex4](https://user-images.githubusercontent.com/46929592/53071722-16805e00-3509-11e9-90c6-acaaef212c43.jpg)
-
-Movement of Dropper||||
- storing of objects |   | |   |   
+|Control of Dropper||||
+|storing of objects |![th6x19r3yj](https://user-images.githubusercontent.com/46929592/53071927-a45c4900-3509-11e9-9222-bf4dae2b3a44.jpg)  |![thwcdbnqrw](https://user-images.githubusercontent.com/46929592/53071954-bb02a000-3509-11e9-85cc-5790c18e5084.jpg) |   |   
  controller used for dropping
+
+
 
 
 
