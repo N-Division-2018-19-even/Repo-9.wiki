@@ -61,10 +61,10 @@ Hence the best concept selected is: Design-4
 
 
 ### IDENTIFIED LIST OF SUB-SYSTEMS
-1. Storage and dropping unit
-2. Processing unit ( controlling unit)
-3. Rotating unit 
-4. skeleton unit
+1. Frame
+2. Storage and dropper
+3. Rotating unit
+4. Control unit
 
 
 
