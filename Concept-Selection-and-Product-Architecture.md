@@ -38,9 +38,13 @@ Hence the best concept selected is: Design-4
 Design no.|objective |score given | justification
 -----|-----|-----|-----
 1|entertainment|0|Entertainment is same in all designs
-||Aesthetics|+|It is not as coulourful and pleasing to the eyes
+||Aesthetics|+|It iscoulourful and pleasing to the eyes
 ||user-friendly|--|It might cause discomfort to the player when moving the joystick
 ||use of standard parts|--|It requires a storage outside the game to store the objects
+
+Design no.|objective|score given|justification
+----------|---------|-----------|-------------
+|3|Entertainment|0|Entertainment is same in all designs 
 
 
 
