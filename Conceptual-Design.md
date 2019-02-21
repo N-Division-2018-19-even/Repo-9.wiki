@@ -31,7 +31,6 @@ Input the token | Accepts the token.
 ![tree final](https://user-images.githubusercontent.com/41021155/52793250-51127280-3093-11e9-8e67-7bce366e6838.jpg)
 
 ### GLASS BOX
-![final gb2 0](https://user-images.githubusercontent.com/41021155/53017342-c4422d00-3475-11e9-84a7-56a95533ae72.jpg)
 
 
 
