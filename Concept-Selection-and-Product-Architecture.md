@@ -60,7 +60,8 @@ Design no.|objective|score given|justification
 Hence the best concept selected is: Design-4
 
 ### Clustering of sub-functions
-![cluster f](https://user-images.githubusercontent.com/41021155/53177594-54b77380-3616-11e9-8bcc-06deb017cc03.jpg)
+![clustering](https://user-images.githubusercontent.com/41021155/53184592-550a3b80-3623-11e9-98bd-d795f52bfdd5.jpg)
+
 
 
 ### IDENTIFIED LIST OF SUB-SYSTEMS
