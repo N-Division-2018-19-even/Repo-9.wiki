@@ -65,10 +65,12 @@ Hence the best concept selected is: Design-4
 
 
 ### IDENTIFIED LIST OF SUB-SYSTEMS
-1. Frame
-2. Storage and dropper
-3. Rotating unit
-4. Control unit
+no. | SUB-FUNCTIONS | TEAM MEMBER
+---|---|---
+1.|Frame|Vaishnavi D
+2.|Storage and dropper| Shreedhar A 
+3.|Rotating unit| Sharat H
+4.|Control unit| Yamini J
 
 ### Interaction Details
  
