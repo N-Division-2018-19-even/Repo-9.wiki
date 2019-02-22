@@ -89,3 +89,6 @@ The Frame encases the game and acts like the skeleton .it is responsible for the
  
 ![sub4](https://user-images.githubusercontent.com/46955169/53087421-1f832680-352d-11e9-89aa-585b04591d1b.jpg)
 The electrical energy supplied is converted into Mechanical energy and hence the board starts rotating.the board is encased by the frame. the object is dropped onto the board from the storage using dropper.the object when dropped is sensed and score is changed accordingly.And the same score is displayed.
+
+### Component Hierarchy.
+![component](https://user-images.githubusercontent.com/46929592/53216816-d68db800-367b-11e9-93c2-0a97a0dc49d7.jpg)
