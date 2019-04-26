@@ -1,2 +1,0 @@
-# FLOW CHARTS OF SUB-SYSTEMS
-## Sub-system 1
