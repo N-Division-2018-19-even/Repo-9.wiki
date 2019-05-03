@@ -17,6 +17,19 @@
 ![system 2 1](https://user-images.githubusercontent.com/41021155/57145064-0fff4400-6de0-11e9-89ed-ffd4a71c3a2c.png)
 
 
+## Sub-system 3
+### 3D-model
+![system 3 2](https://user-images.githubusercontent.com/41021155/57145407-c8c58300-6de0-11e9-936c-b0cc0413464e.jpg)
+### Flow chart
+![system 3](https://user-images.githubusercontent.com/41021155/57145431-d2e78180-6de0-11e9-9f38-5104c8d07fcf.jpg) 
+### Circuit diagram
+![system 3 1](https://user-images.githubusercontent.com/41021155/57145379-b8ada380-6de0-11e9-8e08-57ad495bb118.png)
+
+
+
+
+
+
 
 
 
