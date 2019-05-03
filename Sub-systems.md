@@ -6,6 +6,9 @@
 ![system 1](https://user-images.githubusercontent.com/41021155/57144758-6324c700-6ddf-11e9-8ca7-3e1afb885fa0.jpg)
 ### Circuit diagram
 ![system 1 1](https://user-images.githubusercontent.com/41021155/57144715-46888f00-6ddf-11e9-99f8-9c323569b0ec.jpg)
+### BOM
+![system 1 3](https://user-images.githubusercontent.com/41021155/57150508-201d2080-6dec-11e9-8319-6e33dacdbaf1.jpg)
+
 
 
 ## Sub-system 2
@@ -15,6 +18,8 @@
 ![system 2](https://user-images.githubusercontent.com/41021155/57145143-302f0300-6de0-11e9-8d1c-4f0c8669019a.jpg)
 ### Circuit diagram
 ![system 2 1](https://user-images.githubusercontent.com/41021155/57145064-0fff4400-6de0-11e9-89ed-ffd4a71c3a2c.png)
+### BOM
+![system 2 3](https://user-images.githubusercontent.com/41021155/57150524-29a68880-6dec-11e9-8e96-ece972d28627.jpg)
 
 
 ## Sub-system 3
@@ -24,6 +29,8 @@
 ![system 3](https://user-images.githubusercontent.com/41021155/57145431-d2e78180-6de0-11e9-9f38-5104c8d07fcf.jpg) 
 ### Circuit diagram
 ![system 3 1](https://user-images.githubusercontent.com/41021155/57145379-b8ada380-6de0-11e9-8e08-57ad495bb118.png)
+### BOM
+![system 3 3](https://user-images.githubusercontent.com/41021155/57150530-2f9c6980-6dec-11e9-8d6a-2ca7bc395555.jpg)
 
 
 ## Sub-system 4
