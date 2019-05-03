@@ -2,7 +2,7 @@
 ## Sub-system 1
 ### 3D-model
 ![system 1 2](https://user-images.githubusercontent.com/41021155/57144739-5acc8c00-6ddf-11e9-905e-d05cfc833c18.jpg)
-###Flow chart
+### Flow chart
 ![system 1](https://user-images.githubusercontent.com/41021155/57144758-6324c700-6ddf-11e9-8ca7-3e1afb885fa0.jpg)
 ### Circuit diagram
 ![system 1 1](https://user-images.githubusercontent.com/41021155/57144715-46888f00-6ddf-11e9-99f8-9c323569b0ec.jpg)
@@ -10,8 +10,17 @@
 
 ## Sub-system 2
 ### 3D-model
+![system 2 2](https://user-images.githubusercontent.com/41021155/57145107-1f7e8d00-6de0-11e9-9185-4f53d63a087c.jpg)
 ### Flow chart
+![system 2](https://user-images.githubusercontent.com/41021155/57145143-302f0300-6de0-11e9-8d1c-4f0c8669019a.jpg)
 ### Circuit diagram
+![system 2 1](https://user-images.githubusercontent.com/41021155/57145064-0fff4400-6de0-11e9-89ed-ffd4a71c3a2c.png)
+
+
+
+
+
+
 
 
 
