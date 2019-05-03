@@ -26,6 +26,16 @@
 ![system 3 1](https://user-images.githubusercontent.com/41021155/57145379-b8ada380-6de0-11e9-8e08-57ad495bb118.png)
 
 
+## Sub-system 4
+### Flow chart 
+![system 4](https://user-images.githubusercontent.com/41021155/57145633-41c4da80-6de1-11e9-8a60-a0ec97b5ceb6.jpg)
+### Circuit diagram
+![system 4 1](https://user-images.githubusercontent.com/41021155/57145619-370a4580-6de1-11e9-80d6-2a75c224e091.png)
+
+
+
+
+
 
 
 
