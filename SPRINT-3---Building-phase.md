@@ -19,7 +19,7 @@ void loop() {
     if(digitalRead(6) == 0)
     {
       Serial.println("hi");
-      analogWrite(9,83);
+      analogWrite(9,100);
       digitalWrite(8,HIGH);
       digitalWrite(7,LOW);
       delay(1000);
@@ -29,5 +29,6 @@ void loop() {
 ## Fabrication plan 
 The board is made of acrylic sheet and has 6 holes in it . It is fixed to the frame using nylon rod. 
 ## Built system 
+![Screenshot_20190505-120222](https://user-images.githubusercontent.com/41021155/57195231-d2302600-6f6d-11e9-8006-ff7536668dcf.png)
 
  
