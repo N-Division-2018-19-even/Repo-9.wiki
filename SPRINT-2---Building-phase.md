@@ -26,7 +26,7 @@
 
 
 ## Interaction aspect details 
-* | Storage and dropper | - | - 
+2 | Storage and dropper | - | - 
 --- | --- | --- | --- 
 Interation | Frame | Rotating unit | Control unit 
 Data interaction | -- | -- | yes 
