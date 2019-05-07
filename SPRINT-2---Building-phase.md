@@ -26,8 +26,16 @@
 
 
 ## Interaction aspect details 
+* | Storage and dropper | - | - 
+--- | --- | --- | --- 
+Interation | Frame | Rotating unit | Control unit 
+Data interaction | -- | -- | yes 
+Material interaction | -- | yes | yes
+Energy interaction | -- | -- | -- 
+Spatial interaction | yes | -- | --
+
 The user will control the dropper using a mobile app specifically built for this.
-When he/she presses on 'DROP' the ball will be pushed forward. And when 'BACK' is pressed the piston comes bac to its original position.
+When he/she presses on 'DROP' the ball will be pushed forward. And when 'BACK' is pressed the piston comes bac to its original position. The dropper is fixed on the frame.The ball falls from this sub system to the rotating unt and also to the control unit.
 
 ## Fabrication plan  
 PVC pipes of different lengths are used to make the dropper. T-shaped connector and 90 degree elbow.
