@@ -1,6 +1,16 @@
 ## Sub system : Rotating Unit 
 ## Interaction Aspects 
+3 | Rotating unit | - | - 
+--- | --- | --- | --- 
+Interation |Frame |Storage and dropper  | Control unit 
+Data interaction | -- | -- | yes 
+Material interaction | -- | yes | yes
+Energy interaction | -- | -- | -- 
+Spatial interaction | yes | -- | --
+
 The token inserted and the IR sensor senses the token and the board starts rotating with a particular rpm.
+The board is fixed o the frame. The ball that is made to fall from the dropper passes through the bard and falls on to the 
+ next sub system.  
 ## Program
 void setup() {
   pinMode(6,INPUT);
