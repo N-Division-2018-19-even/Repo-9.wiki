@@ -4,7 +4,7 @@
 ## Built sub system 
 ![Screenshot_20190505-120822](https://user-images.githubusercontent.com/41021155/57195082-0571b580-6f6c-11e9-8d3c-4f0eb83c3ba0.png)
 ## Interaction details 
-- | FRAME | - | - 
+1 | FRAME | - | - 
 --- | --- | --- | --- 
 Interation | Storage and dropper | Rotating unit | Control unit 
 Data interaction | -- | -- | -- 
