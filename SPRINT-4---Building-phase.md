@@ -1,7 +1,14 @@
 ## Sub system name : CONTROL UNIT 
 ## Interaction aspect details 
-When the ball is made to fall by the user if it falls through the hole and the push buttons gets pressed and the score is increased by 1.
-If the ball does not fall through the hole then no points get increased.
+4 | Control unit  | - | - 
+--- | --- | --- | --- 
+Interation | frame | Storage and dropper | Rotating unit
+Data interaction | -- | yes | yes 
+Material interaction | -- | -- | yes
+Energy interaction | -- | -- | -- 
+Spatial interaction | -- | -- | --
+
+When the ball is made to fall by the user if it falls through the hole and the push buttons gets pressed and the score is increased by 1.When the IR sensor senses the token the board starts rotating. The input given from the user is passed to the servo motor fixe to the dropper and it moves according to the instructions.If the ball does not fall through the hole then no points get increased.
 ## Program
 void setup() {
   pinMode(6,INPUT);
